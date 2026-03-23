@@ -83,7 +83,7 @@ export const vkPlugin = {
         throw new Error(`[vk] account "${accountId}" is not configured: missing token or groupId`);
       }
 
-      const vk = new VK({ token: config.token });
+      const vk = new VK({ token: config.token, pollingGroupId: config.groupId });
 
       ctx.setStatus({
         ...ctx.getStatus(),
